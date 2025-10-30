@@ -56,7 +56,7 @@ body {
 .controls button:active { transform:scale(0.98); }
 
 .main { display:flex; flex-direction:column; gap:18px; }
-. main
+
 section h2 { font-size:18px; color:#fff; margin-bottom:8px; }
 .grid {
   display:grid; grid-template-columns:repeat(2,1fr); gap:12px;
