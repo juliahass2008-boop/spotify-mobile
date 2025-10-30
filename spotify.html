@@ -17,3 +17,61 @@
         <li><button class="playlist-btn">Playlist 3</button></li>
       </ul>
     </nav>
+      <div class="current-song" role="region" aria-label="Player">
+      <div class="song-info">
+        <p class="song-title">Música</p>
+        <p class="song-author">Autor</p>
+      </div>
+      <div class="controls" role="group" aria-label="Controles do player">
+        <div class="controls" role="group" aria-label="Controles do player">
+  <button aria-label="Anterior">
+    <i class="fa-solid fa-arrow-left"></i>
+  </button>
+  <button aria-label="Tocar/Pausar">
+    <i class="fa-solid fa-pause"></i>
+  </button>
+  <button aria-label="Próxima">
+    <i class="fa-solid fa-arrow-right"></i>
+  </button>
+  <button aria-label="Gravador">
+    <i class="fa-solid fa-microphone"></i>
+  </button>
+</div>
+      </div>
+    </div>
+  </aside>
+
+  <!-- CONTEÚDO PRINCIPAL -->
+  <main class="main" role="main">
+    <header class="header">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Spotify_icon.svg" alt="Spotify" class="spotify-logo">
+    </header>
+
+    <section aria-label="Recomendados">
+      <h2>Recomendados</h2>
+      <div class="grid green">
+        <div class="card" aria-hidden="true"></div>
+        <div class="card" aria-hidden="true"></div>
+        <div class="card" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section aria-label="Playlists">
+      <h2>Playlists</h2>
+      <div class="grid blue">
+        <div class="card" aria-hidden="true"></div>
+        <div class="card" aria-hidden="true"></div>
+        <div class="card" aria-hidden="true"></div>
+      </div>
+    </section>
+
+    <section aria-label="Artistas">
+      <h2>Artistas</h2>
+      <div class="grid purple circle">
+        <div class="card" aria-hidden="true"></div>
+        <div class="card" aria-hidden="true"></div>
+        <div class="card" aria-hidden="true"></div>
+      </div>
+    </section>
+  </main>
+</div>
