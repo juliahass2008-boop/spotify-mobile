@@ -1,0 +1,25 @@
+* { margin:0; padding:0; box-sizing:border-box; font-family:Arial, sans-serif; }
+
+body {
+  background:#121212; color:#fff; -webkit-font-smoothing:antialiased;
+  display:flex; justify-content:center; padding:10px;
+}
+.container {
+  width:100%; max-width:420px; /* mobile container width */
+  display:flex; flex-direction:column; gap:14px;
+}
+
+.sidebar {
+  display:flex; flex-direction:column; gap:12px;
+  background:#181818; padding:12px; border-radius:12px;
+}
+
+.top-bar {
+  display:flex; align-items:center; justify-content:space-between; gap:8px;
+}
+
+.icon-btn {
+  background:#222; border:none; color:#fff; padding:8px 10px; border-radius:10px;
+  font-size:16px; cursor:pointer;
+}
+.icon-btn:focus { outline:2px solid rgba(255,255,255,0.06); }
