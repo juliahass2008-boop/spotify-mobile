@@ -56,3 +56,28 @@ body {
 .controls button:active { transform:scale(0.98); }
 
 .main { display:flex; flex-direction:column; gap:18px; }
+. main
+section h2 { font-size:18px; color:#fff; margin-bottom:8px; }
+.grid {
+  display:grid; grid-template-columns:repeat(2,1fr); gap:12px;
+}
+.card { height:90px; border-radius:10px; transition:transform .12s ease, box-shadow .12s ease; }
+.card:hover { transform:translateY(-6px); box-shadow:0 8px 20px rgba(0,0,0,0.5); }
+
+.green .card { background:#6ea96e; }
+.blue  .card { background:#768adf; }
+.purple .card { background:#c78ddf; border-radius:12px; }
+
+
+.purple.circle { display:flex; gap:12px; justify-content:flex-start; align-items:center; }
+.purple.circle .card { width:84px; height:84px; border-radius:50%; }
+
+@media (min-width:769px) {
+  .container { max-width:1200px; display:flex; flex-direction:row; gap:20px; }
+  .sidebar { width:260px; height:calc(100vh - 40px); display:flex; flex-direction:column; justify-content:space-between; }
+  .main { flex:1; padding:24px; overflow-y:auto; }
+  .grid { grid-template-columns:repeat(3,1fr); }
+  .spotify-logo { width:30px; } 
+  .purple.circle { display:flex; gap:18px; }
+  .purple.circle .card { width:120px; height:120px; border-radius:50%; }
+}
